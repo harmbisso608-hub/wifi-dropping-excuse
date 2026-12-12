@@ -4,7 +4,16 @@
 [![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/harmbisso608-hub/wifi-dropping-excuse/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
 [![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/harmbisso608-hub/wifi-dropping-excuse/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
 
-One line, carried by a tiny program: running it writes the Wi-Fi's own excuse for dropping: 47 devices updating at once, a microwave screaming in its frequency, and a union break. The program refuses to write anything outside the gate's 1 to 200 character limit, and reads the file back to prove the line on disk is the line in the source.
+The router finally gets to explain itself. Forty-seven devices
+demanded updates at the same moment, the microwave started
+screaming across its frequency, and the connection simply took
+the break it had earned.
+
+> I dropped because 47 devices asked for updates at once and the microwave started screaming in my frequency; even routers need a union break.
+
+The program checks the excuse against the 200 character gate,
+writes it to `/output/entry.txt`, then reads the file back and
+verifies both the full text and the closing punchline.
 
 ## Run it
 
